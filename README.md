@@ -1,81 +1,88 @@
 Hi 👋, I'm Pavan Kumar
 
-💻 Aspiring Software Developer | Python Developer | Full Stack Developer
+💻 Aspiring Software Developer | Web Developer | Programmer
 
-Welcome to my GitHub profile! I'm passionate about programming, software development and building real-world applications. I enjoy learning new technologies, solving problems and improving my technical skills.
+I'm a passionate software developer interested in building practical applications, exploring new technologies, and solving real-world problems through programming.
+
+I enjoy developing websites, working on software projects, and continuously improving my technical and problem-solving skills.
 
 🚀 About Me
 
-- 👨‍💻 Interested in Software Development and Programming.
-- 🐍 Learning and developing applications using Python.
-- ☕ Exploring Java and Object-Oriented Programming.
-- 🌐 Interested in Web Development.
-- 🗄️ Learning Database Management and SQL.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🔍 Interested in solving real-world problems through technology.
-- 📚 Always learning and improving my technical knowledge.
+- 👨‍💻 Interested in Software Development and Web Development
+- 💻 Passionate about building real-world applications
+- 🌐 Working with HTML, CSS and JavaScript
+- 🐍 Interested in Python Programming
+- ☕ Exploring Java and Object-Oriented Programming
+- 🗄️ Interested in SQL and Database Management
+- 🚀 Exploring modern web technologies
+- 🔍 Looking for Software Development opportunities
 
 🛠️ Technical Skills
 
-Programming Languages
+Programming
 
-- Python
-- Java
-- SQL
+Python | Java | JavaScript | SQL
 
 Web Development
 
-- HTML
-- CSS
-- JavaScript
-- React.js
-
-Backend Development
-
-- Flask
-- FastAPI
+HTML | CSS | JavaScript | TypeScript
 
 Database
 
-- MySQL
-- SQL
+MySQL | SQL
 
-Tools & Technologies
+Development Tools
 
-- Git
-- GitHub
-- VS Code
+Git | GitHub | VS Code
 
 Core Concepts
 
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Problem Solving
+Data Structures and Algorithms
+Object-Oriented Programming
+Problem Solving
+Database Management
 
 📌 Featured Projects
 
-1. Python Projects
+🌐 Personal Portfolio
 
-Developing Python applications to improve programming and problem-solving skills.
+A personal portfolio website showcasing professional information, technical skills and projects.
 
-2. Web Development Projects
+Technologies: HTML, CSS, JavaScript
 
-Building responsive websites using HTML, CSS and JavaScript.
+🤖 Twiggy Genie
 
-3. Database Projects
+A software development project focused on building an interactive application.
 
-Working with SQL and MySQL to manage and retrieve data.
+Technologies: TypeScript
+
+💻 Web Development Projects
+
+Developed web-based projects to improve frontend development and programming skills.
+
+Technologies: HTML, CSS, JavaScript
+
+📚 Currently Learning
+
+- Advanced Programming
+- Full Stack Development
+- Python Development
+- Java Programming
+- Database Management
+- Data Structures and Algorithms
+- Modern Web Technologies
 
 📊 GitHub Activities
 
-- Learning new technologies.
-- Building personal projects.
-- Practicing coding challenges.
-- Exploring open-source development.
+- Building personal projects
+- Improving programming skills
+- Exploring new technologies
+- Practicing problem-solving
 
-🤝 Connect With Me
+🤝 Let's Connect
 
-- GitHub: https://github.com/pavan-kumar12345
+💼 LinkedIn: [Add Pavan's LinkedIn URL]
 
-⭐ Thanks for visiting my GitHub profile!
+🐙 GitHub: https://github.com/pavan-kumar12345
+
+💡 "Learning, building and growing through technology, one project at a time."
