@@ -1,4 +1,4 @@
-# Hi 👋, I'm Kavya Poona
+# Hi 👋, I'm MITIKIRI PAVAN KUMAR
 
 ### 💻 Computer Science Engineering Graduate | Python Developer | Full Stack Enthusiast
 
