@@ -101,7 +101,7 @@ An embedded safety system designed to detect driver drowsiness using an eye-blin
 
 ## 🤝 Let's Connect
 
-📧 **Email:** poonakavya@gmail.com
+📧 **Email:** mitikiripavankumar.m@gmail.com
 
 💼 **LinkedIn:** https://www.linkedin.com/in/kavya-poona-994853268
 
