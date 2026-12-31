@@ -1,88 +1,112 @@
-Hi 👋, I'm Pavan Kumar
+# Hi 👋, I'm Kavya Poona
 
-💻 Aspiring Software Developer | Web Developer | Programmer
+### 💻 Computer Science Engineering Graduate | Python Developer | Full Stack Enthusiast
 
-I'm a passionate software developer interested in building practical applications, exploring new technologies, and solving real-world problems through programming.
+I'm a Computer Science Engineering graduate passionate about building practical software solutions and learning modern technologies.
 
-I enjoy developing websites, working on software projects, and continuously improving my technical and problem-solving skills.
+I enjoy working with **Python, SQL, Flask, React.js, Machine Learning, and AWS**, and I'm currently focused on strengthening my software development and full-stack development skills.
 
-🚀 About Me
+---
 
-- 👨‍💻 Interested in Software Development and Web Development
-- 💻 Passionate about building real-world applications
-- 🌐 Working with HTML, CSS and JavaScript
-- 🐍 Interested in Python Programming
-- ☕ Exploring Java and Object-Oriented Programming
-- 🗄️ Interested in SQL and Database Management
-- 🚀 Exploring modern web technologies
-- 🔍 Looking for Software Development opportunities
+## 🚀 About Me
 
-🛠️ Technical Skills
+* 🎓 B.Tech in **Computer Science & Engineering**
+* 💻 Interested in **Python Development & Full Stack Development**
+* 🐍 Working with **Python, Flask and FastAPI**
+* 🌐 Learning and building applications using **React.js**
+* 🗄️ Working with **SQL and MySQL**
+* 🤖 Interested in **Machine Learning and AI**
+* ☁️ Exploring **AWS and cloud technologies**
+* 🔍 Currently looking for **Software Development / IT opportunities**
 
-Programming
+---
 
-Python | Java | JavaScript | SQL
+## 🛠️ Technical Skills
 
-Web Development
+### Programming
 
-HTML | CSS | JavaScript | TypeScript
+`Python` `Java` `SQL`
 
-Database
+### Web Development
 
-MySQL | SQL
+`HTML` `CSS` `JavaScript` `React.js` `Flask` `FastAPI`
 
-Development Tools
+### Database
 
-Git | GitHub | VS Code
+`MySQL` `SQL`
 
-Core Concepts
+### AI & Machine Learning
 
-Data Structures and Algorithms
-Object-Oriented Programming
-Problem Solving
-Database Management
+`TensorFlow` `Keras` `CNN` `SVM` `Machine Learning`
 
-📌 Featured Projects
+### Cloud & Tools
 
-🌐 Personal Portfolio
+`AWS` `Git` `GitHub` `VS Code`
 
-A personal portfolio website showcasing professional information, technical skills and projects.
+---
 
-Technologies: HTML, CSS, JavaScript
+## 📌 Featured Projects
 
-🤖 Twiggy Genie
+### 🏥 Hospital Appointment System
 
-A software development project focused on building an interactive application.
+A web-based application for managing patients, doctors, departments and hospital appointments.
 
-Technologies: TypeScript
+**Technologies:** Python, Flask, React.js, MySQL
 
-💻 Web Development Projects
+---
 
-Developed web-based projects to improve frontend development and programming skills.
+### 🩸 AI-Powered Blood Group Prediction
 
-Technologies: HTML, CSS, JavaScript
+A machine-learning based project that predicts blood groups using finger-pattern images.
 
-📚 Currently Learning
+**Technologies:** Python, CNN, SVM, TensorFlow, Flask, React.js
 
-- Advanced Programming
-- Full Stack Development
-- Python Development
-- Java Programming
-- Database Management
-- Data Structures and Algorithms
-- Modern Web Technologies
+---
 
-📊 GitHub Activities
+### 🧪 Hazardous Chemical Tracking & Alert System
 
-- Building personal projects
-- Improving programming skills
-- Exploring new technologies
-- Practicing problem-solving
+An embedded system designed to improve laboratory safety by detecting hazardous gases and monitoring environmental conditions.
 
-🤝 Let's Connect
+**Technologies:** Arduino UNO, MQ-5, DHT11, RFID, Buzzer, LED
 
-💼 LinkedIn: [Add Pavan's LinkedIn URL]
+---
 
-🐙 GitHub: https://github.com/pavan-kumar12345
+### 🚗 Accident Prevention Using Eye Blink Sensor
 
-💡 "Learning, building and growing through technology, one project at a time."
+An embedded safety system designed to detect driver drowsiness using an eye-blink sensor.
+
+**Technologies:** Arduino, Eye Blink Sensor
+
+---
+
+## 📚 Currently Learning
+
+* Advanced Python
+* Full Stack Development
+* REST APIs
+* SQL & Database Design
+* Machine Learning
+* AWS Cloud
+* Data Structures & Algorithms
+
+---
+
+## 📊 GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=default)
+
+---
+
+## 🤝 Let's Connect
+
+📧 **Email:** poonakavya@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/in/kavya-poona-994853268
+
+🐙 **GitHub:** https://github.com/poonakavya
+
+---
+
+### 💡 “Building, learning, and improving one project at a time.”
